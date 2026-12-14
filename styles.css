@@ -246,9 +246,18 @@ img {
 }
 
 .hero h1 {
-  font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
   font-weight: 800;
   margin-bottom: 1rem;
+  line-height: 1.15;
+}
+
+.hero-greeting {
+  display: block;
+  font-size: clamp(1.15rem, 1.8vw, 1.45rem);
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.25rem;
 }
 
 .gradient-text {
@@ -280,10 +289,10 @@ img {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.78rem 1.35rem;
+  padding: 0.72rem 1.15rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   border: 1px solid transparent;
   cursor: pointer;
   transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
