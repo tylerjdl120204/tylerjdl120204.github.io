@@ -1,0 +1,732 @@
+<!--  -->
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tyler Joshua Y. De Leon | Software Developer Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Tyler Joshua Y. De Leon — Full-Stack & Cross-Platform Developer (C#, .NET MAUI, PHP, Laravel, Java, C++, JavaScript, Tailwind CSS, SQL, Supabase), TOPCIT Level 2, UCLM Academic Scholar, and Cisco NetAcad Certified." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Tyler De Leon Home">
+        <span class="brand-mark">TD</span>
+        <span class="brand-name">Tyler De Leon</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme"
+          title="Toggle light/dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menuToggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Available for Internships &amp; Junior Developer Roles
+          </div>
+          <h1>
+            Hi, I'm <span class="gradient-text">Tyler Joshua Y. De Leon</span>
+          </h1>
+          <p class="hero-subtitle">
+            Software Developer, <strong>TOPCIT Level 2</strong> passer &amp; UCLM Academic Scholar
+            building web, mobile, and desktop apps with <strong>C# (.NET MAUI)</strong>,
+            <strong>PHP (Laravel)</strong>, <strong>Java</strong>, <strong>C++</strong>,
+            <strong>JavaScript</strong>, <strong>Tailwind CSS</strong>, and <strong>Supabase / SQL</strong> —
+            plus Cisco networking, digital logic wiring, and Adobe Premiere Pro video editing.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://github.com/tylerjdl120204" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub Profile
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a href="assets/TYLER_DE_LEON_RESUME.docx" download class="btn btn-ghost">
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Lapu-Lapu City, Cebu
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              University of Cebu – Lapu-Lapu &amp; Mandaue
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-ring">
+              <img src="assets/profile.jpg" alt="Portrait of Tyler Joshua Y. De Leon" class="profile-img" />
+            </div>
+            <div class="profile-stats">
+              <div class="stat">
+                <span class="stat-value">TOPCIT</span>
+                <span class="stat-label">Level 2 Passer</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">3</span>
+                <span class="stat-label">Cisco Certs</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">Dean's</span>
+                <span class="stat-label">Consistent Lister</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About Me</span>
+          <h2>Combining Code, Documentation &amp; Leadership</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <p>
+              I am an IT student, <strong>TOPCIT Level 2</strong> achiever, and
+              <strong>Academic Scholar</strong> at the
+              <strong>University of Cebu – Lapu-Lapu and Mandaue (UCLM)</strong>, consistently
+              recognized on the Dean's List. I build full-stack web and cross-platform applications
+              using <strong>C# (.NET MAUI)</strong>, <strong>PHP (Laravel)</strong>,
+              <strong>Java</strong>, <strong>C++</strong>, <strong>HTML/CSS</strong>,
+              <strong>JavaScript</strong>, <strong>Tailwind CSS</strong>, <strong>SQL</strong>, and
+              <strong>Supabase</strong>, managed through <strong>GitHub</strong>.
+            </p>
+            <p>
+              Beyond software, I have hands-on experience in Cisco networking &amp; cybersecurity,
+              <strong>digital logic circuit wiring</strong> (such as timed LED traffic light systems),
+              project management, technical documentation, and video editing in
+              <strong>Adobe Premiere Pro</strong>.
+            </p>
+          </div>
+
+          <div class="card info-card reveal">
+            <h3>Quick Details</h3>
+            <ul class="detail-list">
+              <li>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Lapu-Lapu City, Cebu, PH</span>
+              </li>
+              <li>
+                <span class="detail-label">Email</span>
+                <span class="detail-value">
+                  <a href="mailto:tylerjoshuadeleon@gmail.com">tylerjoshuadeleon@gmail.com</a>
+                </span>
+              </li>
+              <li>
+                <span class="detail-label">Phone</span>
+                <span class="detail-value">09562436858</span>
+              </li>
+              <li>
+                <span class="detail-label">GitHub</span>
+                <span class="detail-value">
+                  <a href="https://github.com/tylerjdl120204" target="_blank" rel="noopener noreferrer">github.com/tylerjdl120204</a>
+                </span>
+              </li>
+              <li>
+                <span class="detail-label">Tinkercad</span>
+                <span class="detail-value">
+                  <a href="https://www.tinkercad.com/users/kJWEfpyZsVX" target="_blank" rel="noopener noreferrer">tinkercad.com/users/kJWEfpyZsVX</a>
+                </span>
+              </li>
+              <li>
+                <span class="detail-label">Core Stack</span>
+                <span class="detail-value">C#/.NET MAUI, PHP/Laravel, Java, C++, JS, SQL, Supabase</span>
+              </li>
+              <li>
+                <span class="detail-label">Recognition</span>
+                <span class="detail-value">TOPCIT Level 2 &bull; UCLM Scholar</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2>Technical &amp; Soft Skills</h2>
+          <p class="section-desc">
+            Filter by category to explore my programming languages, technical toolkit, and
+            interpersonal strengths.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Skill categories">
+          <button class="filter-btn active" data-filter="all" type="button">All Skills</button>
+          <button class="filter-btn" data-filter="languages" type="button">Languages</button>
+          <button class="filter-btn" data-filter="frameworks" type="button">Frameworks &amp; DB</button>
+          <button class="filter-btn" data-filter="tools" type="button">Tools, Hardware &amp; Media</button>
+          <button class="filter-btn" data-filter="soft" type="button">Soft Skills</button>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Languages -->
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">C#</div>
+            <h3>C#</h3>
+            <p>Object-oriented desktop, backend, and cross-platform .NET application development.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">PHP</div>
+            <h3>PHP</h3>
+            <p>Server-side web development, dynamic database-driven applications, and backend APIs.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">Java</div>
+            <h3>Java</h3>
+            <p>Cross-platform OOP software engineering, data structures, and robust application logic.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">C++</div>
+            <h3>C++</h3>
+            <p>Systems programming, algorithms, and performance-oriented object-oriented design.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">JS</div>
+            <h3>JavaScript</h3>
+            <p>Interactive frontend behavior, DOM manipulation, and modern web application logic.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">WEB</div>
+            <h3>HTML &amp; CSS</h3>
+            <p>Semantic markup, responsive layouts, Flexbox/Grid, and accessible UI styling.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="languages">
+            <div class="skill-icon">SQL</div>
+            <h3>SQL</h3>
+            <p>Relational database design, queries, joins, indexing, and data management.</p>
+            <span class="tag">Language</span>
+          </article>
+
+          <!-- Frameworks & DB -->
+          <article class="card skill-card reveal" data-category="frameworks">
+            <div class="skill-icon">LRV</div>
+            <h3>Laravel</h3>
+            <p>Full-stack PHP web applications with MVC architecture, routing, auth, and Eloquent ORM.</p>
+            <span class="tag">Framework</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="frameworks">
+            <div class="skill-icon">MAUI</div>
+            <h3>.NET MAUI</h3>
+            <p>Cross-platform mobile and desktop apps built with C# and XAML from a shared codebase.</p>
+            <span class="tag">Framework</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="frameworks">
+            <div class="skill-icon">TW</div>
+            <h3>Tailwind CSS</h3>
+            <p>Rapid, utility-first responsive UI development with clean, consistent design systems.</p>
+            <span class="tag">CSS Framework</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="frameworks">
+            <div class="skill-icon">SB</div>
+            <h3>Supabase</h3>
+            <p>Postgres database backend, authentication, real-time data, and cloud storage integration.</p>
+            <span class="tag">Backend / DB</span>
+          </article>
+
+          <!-- Tools, Hardware & Media -->
+          <article class="card skill-card reveal" data-category="tools">
+            <div class="skill-icon">GH</div>
+            <h3>GitHub</h3>
+            <p>Version control, branching workflows, pull requests, and collaborative code hosting.</p>
+            <span class="tag">Tool</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="tools">
+            <div class="skill-icon">DL</div>
+            <h3>Digital Logic Wiring</h3>
+            <p>Breadboard circuit assembly and timing logic, including timed LED traffic light systems.</p>
+            <span class="tag">Hardware</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="tools">
+            <div class="skill-icon">Pr</div>
+            <h3>Adobe Premiere Pro</h3>
+            <p>Video editing, timeline cutting, color/audio polish, and multimedia presentations.</p>
+            <span class="tag">Video Editing</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="tools">
+            <div class="skill-icon">PM</div>
+            <h3>Project Management</h3>
+            <p>Planning milestones, coordinating deliverables, and keeping team projects on schedule.</p>
+            <span class="tag">Hard Skill</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="tools">
+            <div class="skill-icon">DOC</div>
+            <h3>Technical Documentation</h3>
+            <p>Writing clear system specifications, user manuals, and structured project reports.</p>
+            <span class="tag">Hard Skill</span>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="card skill-card reveal" data-category="soft">
+            <div class="skill-icon">COM</div>
+            <h3>Communication</h3>
+            <p>Translating technical concepts clearly for teammates, advisers, and stakeholders.</p>
+            <span class="tag">Soft Skill</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="soft">
+            <div class="skill-icon">TM</div>
+            <h3>Teamwork</h3>
+            <p>Collaborating effectively across roles to build cohesive software and academic projects.</p>
+            <span class="tag">Soft Skill</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="soft">
+            <div class="skill-icon">LDR</div>
+            <h3>Leadership</h3>
+            <p>Guiding project direction, motivating peers, and taking ownership of outcomes.</p>
+            <span class="tag">Soft Skill</span>
+          </article>
+
+          <article class="card skill-card reveal" data-category="soft">
+            <div class="skill-icon">ADP</div>
+            <h3>Adaptability</h3>
+            <p>Learning new tools, frameworks, and requirements quickly in fast-moving environments.</p>
+            <span class="tag">Soft Skill</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured Work</span>
+          <h2>Projects Showcase</h2>
+          <p class="section-desc">
+            Selected software, full-stack web, cross-platform, and digital logic projects built
+            across academic coursework and personal development.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1st Year Web Project -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">1st Year Project</span>
+              <span class="project-year">Web Dev</span>
+            </div>
+            <h3>Final Website Project</h3>
+            <p>
+              First-year web development project showcasing foundational frontend structure,
+              clean layout design, and responsive styling, hosted on GitHub.
+            </p>
+            <div class="tech-pills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>GitHub</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tylerjdl120204/FINALWEBSITE" target="_blank" rel="noopener noreferrer" class="text-link">View Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Hardware / Digital Logic Project -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Digital Logic</span>
+              <span class="project-year">Hardware</span>
+            </div>
+            <h3>Timed Traffic Light LED Circuit</h3>
+            <p>
+              Digital logic breadboard circuit implementing a timed red, yellow, and green LED
+              traffic light sequence using clean physical wiring and timing logic.
+            </p>
+            <div class="tech-pills">
+              <span>Digital Logic</span>
+              <span>Circuit Wiring</span>
+              <span>LED Timing</span>
+              <span>Tinkercad</span>
+            </div>
+            <div class="project-links" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://www.tinkercad.com/things/koO6oY9U8FI-super-juttuli-kieran" target="_blank" rel="noopener noreferrer" class="text-link">View Circuit &rarr;</a>
+              <a href="https://www.tinkercad.com/users/kJWEfpyZsVX" target="_blank" rel="noopener noreferrer" class="text-link">All Tinkercad Designs &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Pickleball Booking System -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Web Application</span>
+              <span class="project-year">Booking System</span>
+            </div>
+            <h3>Pickleball Booking System</h3>
+            <p>
+              Court reservation and scheduling application designed to simplify pickleball court
+              bookings, time-slot availability, and reservation management.
+            </p>
+            <div class="tech-pills">
+              <span>Full-Stack</span>
+              <span>Scheduling</span>
+              <span>GitHub</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tylerjdl120204/pickleball-booking" target="_blank" rel="noopener noreferrer" class="text-link">View Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- SEARCH Project -->
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-badge">Software Project</span>
+              <span class="project-year">GitHub Repo</span>
+            </div>
+            <h3>SEARCH</h3>
+            <p>
+              Search-focused application implementing structured querying, record lookup, and
+              clean filtering logic, maintained on GitHub.
+            </p>
+            <div class="tech-pills">
+              <span>Search &amp; Filtering</span>
+              <span>Programming</span>
+              <span>GitHub</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/tylerjdl120204/SEARCH" target="_blank" rel="noopener noreferrer" class="text-link">View Repository &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="section section-alt" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Credentials</span>
+          <h2>Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card reveal">
+            <h3 class="sub-heading">Honors &amp; Experience</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>TOPCIT Level 2 Achiever</h4>
+                  <p>Test of Practical Competency in ICT — Level 2 Certification</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>UCLM Academic Scholar</h4>
+                  <p>University of Cebu – Lapu-Lapu and Mandaue</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Consistent Dean's Lister</h4>
+                  <p>Recognized for sustained academic excellence</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>ICT Congress (2024, 2025, 2026)</h4>
+                  <p>University of Cebu – Lapu-Lapu and Mandaue</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Photojournalism Champion – Intramurals</h4>
+                  <p>University of Cebu – Lapu-Lapu and Mandaue</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="sub-heading">Certifications &amp; Assessments</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-badge">L2</div>
+                <div>
+                  <h4>TOPCIT Level 2</h4>
+                  <p>Test of Practical Competency in ICT</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-badge">CCNA</div>
+                <div>
+                  <h4>CCNA: Switching, Routing, and Wireless Essentials</h4>
+                  <p>Cisco Networking Academy Certificate</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-badge">NET</div>
+                <div>
+                  <h4>Networking Essentials</h4>
+                  <p>Cisco Networking Academy Certificate</p>
+                </div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-badge">SEC</div>
+                <div>
+                  <h4>Introduction to Cybersecurity</h4>
+                  <p>Cisco Networking Academy Certificate</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Reference Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Background</span>
+          <h2>Education &amp; Reference</h2>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card reveal">
+            <h3 class="sub-heading">Educational Attainment</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Tertiary</h4>
+                  <p>University of Cebu – Lapu-Lapu and Mandaue</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Secondary</h4>
+                  <p>University of Cebu – Lapu-Lapu and Mandaue</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-dot"></span>
+                <div>
+                  <h4>Primary</h4>
+                  <p>Marie Ernestine School</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <h3 class="sub-heading">Character Reference</h3>
+            <div class="reference-box">
+              <h4>Mr. John Henry T. Tero</h4>
+              <p class="ref-role">Capstone Project Adviser</p>
+              <p class="ref-org">University of Cebu – Lapu-Lapu and Mandaue</p>
+              <div class="ref-contacts">
+                <a href="tel:09690949044">09690949044</a>
+                <span>&bull;</span>
+                <a href="mailto:jtero@uc.edu.ph">jtero@uc.edu.ph</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Contact</span>
+          <h2>Let's Work Together</h2>
+          <p class="section-desc">
+            Interested in collaborating or hiring? Reach out directly via email, phone, or the
+            quick message form below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info reveal">
+            <h3>Direct Contact</h3>
+            <div class="contact-item">
+              <div>
+                <span class="detail-label">Email</span>
+                <p>tylerjoshuadeleon@gmail.com</p>
+              </div>
+              <button class="btn btn-sm btn-secondary copy-btn" type="button" data-copy="tylerjoshuadeleon@gmail.com">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="detail-label">Phone</span>
+                <p>09562436858</p>
+              </div>
+              <button class="btn btn-sm btn-secondary copy-btn" type="button" data-copy="09562436858">
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="detail-label">GitHub</span>
+                <p>
+                  <a href="https://github.com/tylerjdl120204" target="_blank" rel="noopener noreferrer">github.com/tylerjdl120204</a>
+                </p>
+              </div>
+              <a
+                href="https://github.com/tylerjdl120204"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                Visit
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="detail-label">Tinkercad</span>
+                <p>
+                  <a href="https://www.tinkercad.com/users/kJWEfpyZsVX" target="_blank" rel="noopener noreferrer">tinkercad.com/users/kJWEfpyZsVX</a>
+                </p>
+              </div>
+              <a
+                href="https://www.tinkercad.com/users/kJWEfpyZsVX"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-secondary"
+              >
+                Visit
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <div>
+                <span class="detail-label">Address</span>
+                <p>Albrit Subdivision, Timpolok Babag 1, Lapu-Lapu City</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4"
+                placeholder="Hi Tyler, I'd like to connect regarding..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Tyler Joshua Y. De Leon. All rights reserved.</p>
+      <div style="display: flex; gap: 1.25rem; align-items: center;">
+        <a href="https://github.com/tylerjdl120204" target="_blank" rel="noopener noreferrer" class="back-to-top">GitHub</a>
+        <a href="https://www.tinkercad.com/users/kJWEfpyZsVX" target="_blank" rel="noopener noreferrer" class="back-to-top">Tinkercad</a>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
